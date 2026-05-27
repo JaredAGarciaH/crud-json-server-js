@@ -1,0 +1,21 @@
+{
+  "name": "crud-json-server-js",
+  "version": "1.0.0",
+  "description": "Proyecto CRUD de productos usando json-server y JavaScript puro.",
+  "main": "public/app.js",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000",
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [
+    "crud",
+    "json-server",
+    "javascript",
+    "fetch"
+  ],
+  "author": "Jared Alejandro Garcia Hoyos",
+  "license": "MIT",
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
